@@ -53,16 +53,16 @@ https://github.com/elisavetera-a11y/lab-8/tree/master/src
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- testSumRangeReverseOrder failed. 2/3 tests were fine, but sumRange(5, 1) was excpcting a 145 for return but gave a 0 instead.
 
 ## What was the issue in the code?
--
+- the method assumed start was always less than or equal to end... whn numbers are given in reverse order like (5, 1) the loop starts at 5 and checks 5 <= 1 which is undeniably false, and the loop never runs, so the sum/return is 0
 
 ## What change did you make to fix it?
--
+- i added an if statement prior to the loop that checks if the start is greater than the end. If that's true then the two values are swapped using temp so that start is always a smaller number. this way the loop doesn't need to be changed and (5, 1) becomes 1 through 5 and returns 15.
 
 ## How did the tests help guide your fix?
--
+- the code looked right at first and 2/3 seemed to pass, getting a 0 for one told me the roop didn't run at all, which led me to the start and end values. the other two tests passing again confirmed me swapping values for test three didn't break it worse.
 
 ---
 
