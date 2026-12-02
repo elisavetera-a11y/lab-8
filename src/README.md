@@ -1,10 +1,10 @@
 # Lab Reflection: Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Samuel Murrish.
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/elisavetera-a11y/lab-8/tree/master/src
 
 ---
 
@@ -12,26 +12,29 @@ Paste your GitHub repository URL here.
 
 ## What did you include in this commit?
 -
+I fought my way through setting up the IDE and getting it connected to git, I'm reminded why I liked filezilla back in the late 2000's early 2010's when I was building websites pre HTML5... 
 
+I loaded a completely unedited copy of all items... also strongly dislike having to manually type each item from the virtual machine, very very slow when you're accessing it from across the world.
 ## What was the purpose of this commit?
 -
-
+The purpose of this commit was to push the original, bugged product as a starting point, a base/top of the tower missing all the steps to get to the lookout point.
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
 -
+line 8 - exceeds, and line 16 meets (task1test) were failing prior to fixing the program.
 
 ## What was the issue in the code?
 -
-
+line 6 should have read Exceeds instead of Meets. Line 9 should have read Meets instead of Exceeds. (BuggyProgram.java) these two return lines were swapped 
 ## What change did you make to fix it?
 -
-
+(buggyprogram) lines 6 and 9 swapped. both > on lines 5 and 8 switched to >=
 ## How did the tests help guide your fix?
 -
-
+They showed something was wrong with lines 8 and 16 originally in (task1test), after fixing that issue it began to show issues with line 15 (task1test), which led to determining the comparisons were incorrect.
 ---
 
 # Commit 3: Task 2 (sumEvenNumbers)
